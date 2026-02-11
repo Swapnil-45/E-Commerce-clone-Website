@@ -1,0 +1,2 @@
+The JSA Exports website is a dynamic online platform designed to facilitate and streamline the export of products. This web application is built using a combination of web development technologies, including HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL. It's like a hub where exporters can find customers and use tools to make selling their products easier. It makes the export process more efficient and clear, and it's really easy to use. 
+
